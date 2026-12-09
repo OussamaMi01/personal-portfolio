@@ -4,24 +4,36 @@ module.exports = {
         './pages/**/*.{js,jsx,ts,tsx}',
         './components/**/*.{js,jsx,ts,tsx}',
         './app/**/*.{js,jsx,ts,tsx}',
-        './src/**/*.{js,jsx,ts,tsx}',
+        './lib/**/*.{js,jsx}',
+        './data/**/*.{js,jsx}',
     ],
-    darkMode: 'class',
     theme: {
         extend: {
             colors: {
-                'primary-light': '#F7F8FC',
-                'secondary-light': '#FFFFFF',
-                'ternary-light': '#f6f7f8',
-
-                'primary-dark': '#0D2438',
-                'secondary-dark': '#102D44',
-                'ternary-dark': '#1E3851',
+                bg: 'rgb(var(--color-bg-rgb) / <alpha-value>)',
+                surface: 'rgb(var(--color-surface-rgb) / <alpha-value>)',
+                ink: 'rgb(var(--color-text-rgb) / <alpha-value>)',
+                muted: 'rgb(var(--color-muted-rgb) / <alpha-value>)',
+                line: 'rgb(var(--color-border-rgb) / <alpha-value>)',
+                accent: {
+                    DEFAULT: 'rgb(var(--color-accent-rgb) / <alpha-value>)',
+                    strong: 'rgb(var(--color-accent-strong-rgb) / <alpha-value>)',
+                    soft: 'rgb(var(--color-accent-soft-rgb) / <alpha-value>)',
+                },
+                teal: 'rgb(var(--color-accent-2-rgb) / <alpha-value>)',
+                dark: 'rgb(var(--color-dark-rgb) / <alpha-value>)',
             },
             fontFamily: {
-                'general': ['GeneralSans-Variable', 'sans-serif'],
+                sans: ['General Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
+            },
+            maxWidth: {
+                content: 'var(--content-width)',
+            },
+            borderRadius: {
+                card: 'var(--radius)',
             },
         },
     },
     plugins: [],
-}
+};

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/projects</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/projects</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/skills</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/skills"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/skills"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/skills"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/skills</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/skills"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/skills"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/skills"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/experience</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/experience"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/experience"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/experience"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/experience</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/experience"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/experience"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/experience"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/credentials</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/credentials"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/credentials"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/credentials"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/credentials</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/credentials"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/credentials"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/credentials"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/creative</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/creative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/creative"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/creative"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/creative</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/creative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/creative"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/creative"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/projects/wazuh-siem-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects/wazuh-siem-lab"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects/wazuh-siem-lab"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects/wazuh-siem-lab"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/projects/wazuh-siem-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects/wazuh-siem-lab"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects/wazuh-siem-lab"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects/wazuh-siem-lab"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/projects/keycloak-iam-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects/keycloak-iam-lab"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects/keycloak-iam-lab"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects/keycloak-iam-lab"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/projects/keycloak-iam-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects/keycloak-iam-lab"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects/keycloak-iam-lab"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects/keycloak-iam-lab"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/projects/owasp-asvs-security-audit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects/owasp-asvs-security-audit"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects/owasp-asvs-security-audit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects/owasp-asvs-security-audit"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oussama-missaoui.netlify.app/fr/projects/owasp-asvs-security-audit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oussama-missaoui.netlify.app/projects/owasp-asvs-security-audit"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://oussama-missaoui.netlify.app/fr/projects/owasp-asvs-security-audit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oussama-missaoui.netlify.app/projects/owasp-asvs-security-audit"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

@@ -1,0 +1,201 @@
+{
+  "home": {
+    "hero": {
+      "availability": "Open to cybersecurity PFE opportunities",
+      "location": "Sfax, Tunisia",
+      "title": "Building secure applications and understanding how to defend them.",
+      "intro1": "I'm Oussama Missaoui, a Cybersecurity Master's student at FSEG Sfax, focused on Application Security, IAM and Detection Engineering.",
+      "intro2": "I combine hands-on security labs with a background in full-stack development to explore how applications are built, secured and monitored.",
+      "primaryCta": "Explore Engineering Evidence",
+      "secondaryCta": "Download CV",
+      "tertiaryCta": "Contact Me",
+      "focus": ["Application Security", "IAM", "Detection Engineering"],
+      "portraitAlt": "Portrait of Oussama Missaoui",
+      "metaDegree": "Master's in Cybersecurity · FSEG Sfax",
+      "metaGraduation": "Expected June 2027",
+      "panelTitle": "Engineering Evidence",
+      "panelRows": [
+        { "label": "Detection", "value": "Wazuh SIEM lab" },
+        { "label": "Identity", "value": "Keycloak OIDC / RBAC" },
+        { "label": "Assessment", "value": "OWASP ASVS audit" }
+      ]
+    },
+    "evidence": {
+      "eyebrow": "Engineering Evidence",
+      "title": "Practical security work, documented",
+      "description": "Practical security work documented through configurations, test results, technical notes and implementation evidence.",
+      "categories": [
+        { "title": "Lab architecture", "body": "Multi-VM topologies and component separation." },
+        { "title": "Configuration", "body": "Wazuh rules and Keycloak settings." },
+        { "title": "Testing", "body": "HTTP outcomes and security test scenarios." },
+        { "title": "Assessment", "body": "OWASP ASVS findings register." },
+        { "title": "Documentation", "body": "Risk matrix and remediation plan." },
+        { "title": "Learning", "body": "Current objectives and planned extensions." }
+      ],
+      "statusNote": "Each project separates what is implemented, what has been tested, and what remains in progress."
+    },
+    "projects": {
+      "eyebrow": "Selected work",
+      "title": "Featured projects",
+      "description": "Three projects carry the technical profile: detection engineering, identity and access management, and an application security assessment.",
+      "cta": "All projects"
+    },
+    "capabilities": {
+      "eyebrow": "Technical capabilities",
+      "title": "Three skill tiers, stated honestly",
+      "description": "A technology moves into the practical tier only when there is project or documented hands-on work behind it.",
+      "cta": "Full skills breakdown"
+    },
+    "experience": {
+      "eyebrow": "Experience",
+      "title": "Professional experience",
+      "cta": "Full experience"
+    },
+    "credentials": {
+      "eyebrow": "Education and credentials",
+      "title": "Study and certification status",
+      "cta": "All credentials"
+    },
+    "microsoft": {
+      "eyebrow": "Learning focus"
+    },
+    "creative": {
+      "eyebrow": "Beyond security",
+      "title": "Creative work",
+      "description": "Visual communication and software engineering are complementary strengths. Design work stays secondary to the security profile, but it shapes how I present technical material.",
+      "cta": "View creative work"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's discuss a cybersecurity PFE opportunity",
+      "description": "I'm open to PFE opportunities in application security, IAM and detection engineering. If a position has a specific duration, we can discuss it directly.",
+      "cta": "Get in touch"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "eyebrow": "Engineering evidence",
+    "description": "Security labs and assessments documented with their implementation, test evidence, limitations and next steps.",
+    "intro": "Each case study states what has been implemented, what has been tested, and what is still in progress. Nothing here is presented as a completed production deployment.",
+    "privateRepo": "Repository not published publicly.",
+    "noResources": "No public repository or demo is available for this project yet.",
+    "relatedTitle": "Other projects",
+    "backLabel": "Back to projects"
+  },
+  "skills": {
+    "title": "Skills",
+    "eyebrow": "Capabilities",
+    "description": "Practical experience, working knowledge and an explicit learning roadmap — kept separate on purpose.",
+    "intro": "The categorisation follows demonstrable work. Technologies listed as working knowledge come from coursework and practice; the learning tier is a roadmap, not a claim of expertise.",
+    "focusTitle": "Security focus areas",
+    "focusChips": [
+      "Application Security",
+      "Identity and Access Management",
+      "Detection Engineering",
+      "SIEM",
+      "Threat monitoring"
+    ],
+    "note": "Microsoft Security topics are a study focus only. No enterprise deployment experience is claimed."
+  },
+  "experience": {
+    "title": "Experience",
+    "eyebrow": "Professional background",
+    "description": "Professional experience, responsibilities and the technologies used.",
+    "intro": "A single documented internship, described at the level of the work actually carried out."
+  },
+  "credentials": {
+    "title": "Credentials",
+    "eyebrow": "Education and credentials",
+    "description": "Academic background, completed coursework, certification preparation and language levels.",
+    "educationHeading": "Education",
+    "courseworkHeading": "Completed coursework",
+    "certificationHeading": "Certification preparation",
+    "languagesHeading": "Languages",
+    "note": "Only completed coursework and in-progress training are listed. Nothing here is presented as an awarded certification unless it has been completed."
+  },
+  "about": {
+    "title": "About",
+    "eyebrow": "Profile",
+    "description": "Cybersecurity master's student with a software engineering foundation and a visual design background.",
+    "paragraphs": [
+      "I'm Oussama Missaoui, currently completing a Master's in Cybersecurity at FSEG Sfax, after a Bachelor's in Computer Science at ISSAT Kasserine.",
+      "My work sits where application development meets security: building applications, testing how they behave under attack, and documenting what can be observed, detected and improved.",
+      "I care about evidence. In my labs I keep the configuration, the test result and the limitation next to each claim, because that is what makes security work reviewable by someone else.",
+      "Before specialising in security, I worked on full-stack web development during an internship at AL Idhafa, contributing to a job portal and recruitment platform.",
+      "Alongside engineering, I have a long-standing practice in graphic design, video editing and visual communication. It is a secondary identity, not the main positioning — but it influences how I structure and present technical work."
+    ],
+    "focusTitle": "What I focus on",
+    "focusItems": [
+      { "title": "Application Security", "body": "Reviewing web applications against OWASP ASVS, documenting findings and remediation priorities." },
+      { "title": "Identity and Access Management", "body": "Centralised authentication and authorisation with Keycloak, OIDC, JWTs and role-based access control." },
+      { "title": "Detection Engineering", "body": "Building and testing detection rules in a Wazuh SIEM lab, mapped to MITRE ATT&CK." }
+    ],
+    "approachTitle": "How I work",
+    "approachBody": "Document first, claim second. Each lab keeps its objectives, implementation notes, test observations and open questions together, so progress is visible and gaps are explicit."
+  },
+  "creative": {
+    "title": "Creative work",
+    "eyebrow": "Beyond security and engineering",
+    "description": "A selection of visual projects, design experiments and digital content.",
+    "intro": "My background in digital creation and visual design has shaped how I approach communication, presentation and user experience. Alongside my technical work, I continue exploring graphic design, video editing and digital storytelling.",
+    "note": "Creative work is a complementary practice. The technical portfolio remains the primary focus.",
+    "cta": "Full portfolio on Behance"
+  },
+  "contact": {
+    "title": "Contact",
+    "eyebrow": "Get in touch",
+    "description": "For PFE opportunities in cybersecurity, collaboration or a technical question, email is the most reliable channel.",
+    "formTitle": "Send a message",
+    "formNote": "This form sends an email directly. A copy is not stored on this website.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "What would you like to discuss?",
+    "privacyNote": "Your details are only used to reply to your message.",
+    "success": "Your message has been sent. I'll reply as soon as possible.",
+    "errorRequired": "Please complete the required fields.",
+    "errorEmail": "Please enter a valid email address.",
+    "errorMessage": "Please write a slightly longer message.",
+    "errorGeneric": "The message could not be sent. Please email me directly instead.",
+    "directTitle": "Direct contact",
+    "locationLabel": "Location",
+    "availabilityLabel": "Availability",
+    "responseNote": "I usually reply within a few days."
+  },
+  "meta": {
+    "home": {
+      "title": "Application Security, IAM & Detection Engineering",
+      "description": "Cybersecurity Master's student at FSEG Sfax, exploring Application Security, IAM and Detection Engineering through hands-on labs and software engineering."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Documented security projects: Wazuh SIEM detection engineering, Keycloak IAM integration and an OWASP ASVS application security audit."
+    },
+    "skills": {
+      "title": "Skills",
+      "description": "Practical security and development skills, working knowledge and a current learning roadmap, separated by level of evidence."
+    },
+    "experience": {
+      "title": "Experience",
+      "description": "Software developer internship at AL Idhafa Company, Kasserine, working on a job portal and recruitment platform."
+    },
+    "credentials": {
+      "title": "Credentials",
+      "description": "Master's in Cybersecurity at FSEG Sfax, Bachelor's in Computer Science at ISSAT Kasserine, completed coursework and ISC2 CC preparation."
+    },
+    "about": {
+      "title": "About",
+      "description": "Cybersecurity master's student with a full-stack development foundation and a complementary visual design background."
+    },
+    "creative": {
+      "title": "Creative work",
+      "description": "Selected graphic design, video editing and visual communication work by Oussama Missaoui, with a link to the full Behance portfolio."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact Oussama Missaoui for cybersecurity PFE opportunities, collaboration or technical questions."
+    }
+  }
+}

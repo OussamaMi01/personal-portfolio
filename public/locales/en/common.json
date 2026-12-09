@@ -1,153 +1,73 @@
 {
-  "navigation": {
-    "home": "Home",
+  "nav": {
+    "overview": "Overview",
     "projects": "Projects",
+    "skills": "Skills",
     "experience": "Experience",
-    "services": "Services",
-    "blog": "Blog",
+    "credentials": "Credentials",
     "about": "About",
+    "creative": "Creative",
     "contact": "Contact"
   },
   "actions": {
-    "hireMe": "Hire Me",
-    "downloadCV": "Download CV",
-    "viewAll": "View All",
-    "readMore": "Read More",
-    "showLess": "Show Less",
-    "getStarted": "Get Started",
-    "learnMore": "Learn More",
-    "submit": "Submit",
-    "send": "Send",
-    "cancel": "Cancel",
-    "save": "Save",
-    "edit": "Edit",
-    "delete": "Delete",
-    "back": "Back",
-    "close": "Close",
-    "viewProject": "View Project",
-    "viewDetails": "View Details",
-    "seeMore": "See More",
-    "explore": "Explore",
-     "backToTop": "Scroll to top"
+    "downloadCv": "Download CV",
+    "contactMe": "Contact me",
+    "exploreEvidence": "Explore Engineering Evidence",
+    "viewAllProjects": "All projects",
+    "openCaseStudy": "Explore case study",
+    "viewCreativeWork": "View creative work",
+    "visitBehance": "Full portfolio on Behance",
+    "sendMessage": "Send message",
+    "sending": "Sending…",
+    "backToProjects": "Back to projects",
+    "skip": "Skip"
   },
   "status": {
-    "available": "Available for work",
-    "busy": "Currently busy",
-    "completed": "Completed",
-    "inProgress": "In Progress",
-    "planned": "Planned"
+    "implemented": "Implemented",
+    "tested": "Tested",
+    "in-progress": "In progress",
+    "planned": "Planned",
+    "completed": "Completed"
   },
-  "theme": {
-    "light": "Light Mode",
-    "dark": "Dark Mode",
-    "system": "System",
-    "switch": "Switch theme"
+  "labels": {
+    "evidence": "Evidence",
+    "objectives": "Objectives",
+    "architecture": "Architecture",
+    "implementation": "Implementation",
+    "testing": "Testing & evidence",
+    "limitations": "Limitations",
+    "nextSteps": "Next steps",
+    "resources": "Resources",
+    "technologies": "Technologies",
+    "status": "Status",
+    "overview": "Overview",
+    "findings": "Findings",
+    "languages": "Languages",
+    "education": "Education",
+    "coursework": "Completed coursework",
+    "certification": "Certification preparation",
+    "availability": "Availability",
+    "focusAreas": "Focus areas"
   },
-  "language": {
-    "en": "English",
-    "fr": "French",
-    "switchTo": "Switch to",
-    "choose": "Choose language",
-    "selectLanguage": "Select your preferred language"
+  "footer": {
+    "tagline": "Application security, identity and detection engineering — built on a full-stack foundation, with visual design as a complementary practice.",
+    "navigation": "Navigation",
+    "connect": "Connect",
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js and Tailwind CSS."
   },
-  "time": {
-    "today": "Today",
-    "yesterday": "Yesterday",
-    "days": "days ago",
-    "hours": "hours ago",
-    "minutes": "minutes ago",
-    "justNow": "Just now"
-  },
-  "errors": {
-    "notFound": "Page not found",
-    "somethingWentWrong": "Something went wrong",
-    "tryAgain": "Please try again",
-    "unauthorized": "Unauthorized access",
-    "forbidden": "Access forbidden",
-    "serverError": "Internal server error",
-    "networkError": "Network error. Please check your connection"
-  },
-  "success": {
-    "saved": "Saved successfully",
-    "updated": "Updated successfully",
-    "deleted": "Deleted successfully",
-    "sent": "Sent successfully"
-  },
-  "loading": {
-    "default": "Loading...",
-    "fetching": "Fetching data...",
-    "saving": "Saving...",
-    "processing": "Processing..."
-  },
-
-   "footer": {
-    "copyright": "© {{year}} Oussama Missaoui. All rights reserved.",
-    "builtWith": "Built with",
-    "hostedOn": "Hosted on",
-    "followMe": "Follow Me",
-    "quickLinks": "Quick Links",
-    "contactInfo": "Contact Info",
-    "about": "Full-Stack Developer & Digital Creator passionate about building innovative solutions and creative digital experiences."
-  },
-  "social": {
-    "github": "GitHub",
-    "linkedin": "LinkedIn",
-    "twitter": "Twitter",
-    "instagram": "Instagram",
-    "facebook": "Facebook",
-    "youtube": "YouTube",
-    "tiktok": "TikTok",
-    "behance": "Behance"
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "mainNav": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSelector": "Language selector",
+    "homeLink": "Oussama Missaoui — go to overview",
+    "externalLink": "opens in a new tab",
+    "evidenceList": "Engineering evidence",
+    "timeline": "Professional timeline"
   },
   "seo": {
-    "defaultTitle": "Oussama Missaoui - Full-Stack Developer & Digital Creator",
-    "defaultDescription": "Full-Stack Developer and Digital Creator specializing in web development, AI solutions, and creative digital experiences.",
-    "keywords": "Full-Stack Developer, Web Development, AI, Machine Learning, Digital Art, Portfolio, Tunisia"
-  },
-  "cookies": {
-    "title": "We use cookies",
-    "message": "This website uses cookies to enhance your browsing experience and analyze our traffic.",
-    "accept": "Accept",
-    "decline": "Decline",
-    "settings": "Cookie Settings"
-  },
-
-  
-
-
-
-  "notification": {
-    "title": "Portfolio Updates & Roadmap",
-    "subtitle": "What's new and what's coming next",
-    "status": "Portfolio Status",
-    "statusMessage": "Fully operational with all core features",
-    "currentFeatures": "✨ Current Features",
-    "inProgress": "🚧 In Development",
-    "upcomingFeatures": "🔮 Coming Soon",
-    "features": {
-      "fullStack": "Full-Stack Development",
-      "mobile": "Mobile App Development",
-      "i18n": "Multi-language Support (EN/FR)",
-      "performance": "Performance Optimized",
-      "security": "Security Best Practices"
-    },
-    "upcoming": {
-      "blog": "Technical Blog Platform",
-      "interactive": "Interactive Code Playground",
-      "pwa": "PWA Mobile App",
-      "cms": "Headless CMS Integration",
-      "analytics": "Advanced Analytics Dashboard"
-    },
-    "progress": {
-      "portfolio": "Portfolio v3.0 Redesign",
-      "api": "REST API Documentation",
-      "testimonials": "Video Testimonials"
-    },
-    "feedback": {
-      "title": "Have suggestions?",
-      "message": "I'd love to hear your ideas for improving this portfolio!",
-      "button": "Share Feedback →"
-    },
-    "footer": "This notification won't bother you again until the next major update."
+    "keywords": "application security, IAM, detection engineering, OWASP ASVS, Wazuh, Keycloak, cybersecurity student, Tunisia"
   }
 }

@@ -1,0 +1,201 @@
+{
+  "home": {
+    "hero": {
+      "availability": "Ouvert aux opportunités de PFE en cybersécurité",
+      "location": "Sfax, Tunisie",
+      "title": "Concevoir des applications sécurisées et comprendre comment les protéger.",
+      "intro1": "Je suis Oussama Missaoui, étudiant en Master Cybersécurité à la FSEG de Sfax, avec un intérêt particulier pour la sécurité applicative, la gestion des identités et des accès (IAM) et l'ingénierie de détection.",
+      "intro2": "Mon parcours combine des travaux pratiques en cybersécurité et une expérience en développement Full-Stack, avec un intérêt pour la conception, la sécurisation et la supervision des applications.",
+      "primaryCta": "Explorer les preuves techniques",
+      "secondaryCta": "Télécharger le CV",
+      "tertiaryCta": "Me contacter",
+      "focus": ["Sécurité applicative", "IAM", "Ingénierie de détection"],
+      "portraitAlt": "Portrait d'Oussama Missaoui",
+      "metaDegree": "Master Cybersécurité · FSEG Sfax",
+      "metaGraduation": "Diplôme prévu en juin 2027",
+      "panelTitle": "Preuves techniques",
+      "panelRows": [
+        { "label": "Détection", "value": "Laboratoire SIEM Wazuh" },
+        { "label": "Identité", "value": "Keycloak OIDC / RBAC" },
+        { "label": "Évaluation", "value": "Audit OWASP ASVS" }
+      ]
+    },
+    "evidence": {
+      "eyebrow": "Preuves techniques",
+      "title": "Un travail de sécurité documenté",
+      "description": "Un travail de sécurité concret, documenté par des configurations, des résultats de tests, des notes techniques et des éléments de mise en œuvre.",
+      "categories": [
+        { "title": "Architecture du laboratoire", "body": "Topologies multi-VM et séparation des composants." },
+        { "title": "Configuration", "body": "Règles Wazuh et paramètres Keycloak." },
+        { "title": "Tests", "body": "Résultats HTTP et scénarios de test de sécurité." },
+        { "title": "Évaluation", "body": "Registre des constats OWASP ASVS." },
+        { "title": "Documentation", "body": "Matrice de risques et plan de remédiation." },
+        { "title": "Apprentissage", "body": "Objectifs en cours et extensions prévues." }
+      ],
+      "statusNote": "Chaque projet distingue ce qui est implémenté, ce qui a été testé et ce qui reste en cours."
+    },
+    "projects": {
+      "eyebrow": "Travaux sélectionnés",
+      "title": "Projets à la une",
+      "description": "Trois projets structurent le profil technique : l'ingénierie de détection, la gestion des identités et des accès, et une évaluation de sécurité applicative.",
+      "cta": "Tous les projets"
+    },
+    "capabilities": {
+      "eyebrow": "Compétences techniques",
+      "title": "Trois niveaux, présentés honnêtement",
+      "description": "Une technologie ne passe au niveau pratique que lorsqu'un projet ou un travail documenté la soutient.",
+      "cta": "Détail des compétences"
+    },
+    "experience": {
+      "eyebrow": "Expérience",
+      "title": "Expérience professionnelle",
+      "cta": "Toute l'expérience"
+    },
+    "credentials": {
+      "eyebrow": "Formation et certifications",
+      "title": "Études et statut des certifications",
+      "cta": "Toutes les certifications"
+    },
+    "microsoft": {
+      "eyebrow": "Axe d'apprentissage"
+    },
+    "creative": {
+      "eyebrow": "Au-delà de la sécurité",
+      "title": "Création visuelle",
+      "description": "Communication visuelle et ingénierie logicielle sont complémentaires. La création reste secondaire par rapport au profil sécurité, mais elle influence ma façon de présenter un contenu technique.",
+      "cta": "Voir les créations"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Discutons d'une opportunité de PFE en cybersécurité",
+      "description": "Je suis ouvert aux opportunités de PFE en sécurité applicative, IAM et ingénierie de détection. Si un poste a une durée précise, nous pouvons en parler directement.",
+      "cta": "Me contacter"
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "eyebrow": "Preuves techniques",
+    "description": "Laboratoires et évaluations de sécurité documentés avec leur mise en œuvre, leurs tests, leurs limites et leurs prochaines étapes.",
+    "intro": "Chaque étude de cas précise ce qui est implémenté, ce qui a été testé et ce qui reste en cours. Rien n'est présenté comme un déploiement de production achevé.",
+    "privateRepo": "Dépôt non publié publiquement.",
+    "noResources": "Aucun dépôt public ni démonstration n'est disponible pour ce projet pour l'instant.",
+    "relatedTitle": "Autres projets",
+    "backLabel": "Retour aux projets"
+  },
+  "skills": {
+    "title": "Compétences",
+    "eyebrow": "Capacités",
+    "description": "Expérience pratique, connaissances opérationnelles et feuille de route d'apprentissage — volontairement séparées.",
+    "intro": "La catégorisation suit le travail démontrable. Les technologies classées en connaissances opérationnelles proviennent de la formation et de la pratique ; le niveau « en apprentissage » est une feuille de route, pas une revendication d'expertise.",
+    "focusTitle": "Axes de sécurité",
+    "focusChips": [
+      "Sécurité applicative",
+      "Gestion des identités et des accès",
+      "Ingénierie de détection",
+      "SIEM",
+      "Surveillance des menaces"
+    ],
+    "note": "Les sujets Microsoft Security constituent uniquement un axe d'étude. Aucune expérience de déploiement en entreprise n'est revendiquée."
+  },
+  "experience": {
+    "title": "Expérience",
+    "eyebrow": "Parcours professionnel",
+    "description": "Expérience professionnelle, responsabilités et technologies utilisées.",
+    "intro": "Un stage documenté, décrit au niveau du travail réellement effectué."
+  },
+  "credentials": {
+    "title": "Certifications",
+    "eyebrow": "Formation et certifications",
+    "description": "Parcours académique, cours suivis, préparation de certification et niveaux de langue.",
+    "educationHeading": "Formation",
+    "courseworkHeading": "Cours suivis",
+    "certificationHeading": "Préparation de certification",
+    "languagesHeading": "Langues",
+    "note": "Seuls les cours terminés et les formations en cours sont indiqués. Aucun élément n'est présenté comme une certification obtenue s'il n'est pas achevé."
+  },
+  "about": {
+    "title": "À propos",
+    "eyebrow": "Profil",
+    "description": "Étudiant en master cybersécurité, avec une base d'ingénierie logicielle et un parcours en design visuel.",
+    "paragraphs": [
+      "Je suis Oussama Missaoui, actuellement en Master Cybersécurité à la FSEG de Sfax, après une licence en informatique à l'ISSAT Kasserine.",
+      "Mon travail se situe à la rencontre du développement et de la sécurité : construire des applications, tester leur comportement face à une attaque, et documenter ce qui peut être observé, détecté et amélioré.",
+      "J'attache de l'importance aux preuves. Dans mes laboratoires, je conserve la configuration, le résultat de test et la limite à côté de chaque affirmation, car c'est ce qui rend un travail de sécurité vérifiable par quelqu'un d'autre.",
+      "Avant de me spécialiser en sécurité, j'ai travaillé sur le développement web full-stack lors d'un stage chez AL Idhafa, en contribuant à un portail d'emploi et à une plateforme de recrutement.",
+      "Parallèlement à l'ingénierie, je pratique depuis longtemps le design graphique, le montage vidéo et la communication visuelle. C'est une identité secondaire, pas le positionnement principal — mais elle influence ma façon de structurer et de présenter le travail technique."
+    ],
+    "focusTitle": "Mes axes de travail",
+    "focusItems": [
+      { "title": "Sécurité applicative", "body": "Évaluation d'applications web au regard d'OWASP ASVS, documentation des constats et des priorités de remédiation." },
+      { "title": "Gestion des identités et des accès", "body": "Authentification et autorisation centralisées avec Keycloak, OIDC, JWT et contrôle d'accès basé sur les rôles." },
+      { "title": "Ingénierie de détection", "body": "Construction et test de règles de détection dans un laboratoire SIEM Wazuh, associées à MITRE ATT&CK." }
+    ],
+    "approachTitle": "Ma méthode",
+    "approachBody": "Documenter d'abord, affirmer ensuite. Chaque laboratoire conserve ensemble ses objectifs, ses notes de mise en œuvre, ses observations de test et ses questions ouvertes, afin que l'avancement soit visible et les lacunes explicites."
+  },
+  "creative": {
+    "title": "Création visuelle",
+    "eyebrow": "Au-delà de la sécurité et de l'ingénierie",
+    "description": "Une sélection de projets visuels, d'expérimentations graphiques et de contenus numériques.",
+    "intro": "Mon parcours en création numérique et en design visuel a façonné ma manière d'aborder la communication, la présentation et l'expérience utilisateur. À côté de mon travail technique, je continue d'explorer le design graphique, le montage vidéo et la narration numérique.",
+    "note": "La création est une pratique complémentaire. Le portfolio technique reste l'axe principal.",
+    "cta": "Portfolio complet sur Behance"
+  },
+  "contact": {
+    "title": "Contact",
+    "eyebrow": "Me contacter",
+    "description": "Pour une opportunité de PFE en cybersécurité, une collaboration ou une question technique, l'e-mail reste le canal le plus fiable.",
+    "formTitle": "Envoyer un message",
+    "formNote": "Ce formulaire envoie un e-mail directement. Aucune copie n'est conservée sur ce site.",
+    "nameLabel": "Nom",
+    "emailLabel": "E-mail",
+    "messageLabel": "Message",
+    "namePlaceholder": "Votre nom",
+    "emailPlaceholder": "vous@exemple.com",
+    "messagePlaceholder": "Quel sujet souhaitez-vous aborder ?",
+    "privacyNote": "Vos coordonnées servent uniquement à répondre à votre message.",
+    "success": "Votre message a bien été envoyé. Je répondrai dès que possible.",
+    "errorRequired": "Merci de compléter les champs obligatoires.",
+    "errorEmail": "Merci de saisir une adresse e-mail valide.",
+    "errorMessage": "Merci d'écrire un message un peu plus détaillé.",
+    "errorGeneric": "Le message n'a pas pu être envoyé. Merci de m'écrire directement par e-mail.",
+    "directTitle": "Contact direct",
+    "locationLabel": "Localisation",
+    "availabilityLabel": "Disponibilité",
+    "responseNote": "Je réponds généralement en quelques jours."
+  },
+  "meta": {
+    "home": {
+      "title": "Cybersécurité, IAM et ingénierie de détection",
+      "description": "Étudiant en Master Cybersécurité à la FSEG de Sfax, explorant la sécurité applicative, l'IAM et l'ingénierie de détection par des laboratoires pratiques et le développement logiciel."
+    },
+    "projects": {
+      "title": "Projets",
+      "description": "Projets de sécurité documentés : ingénierie de détection avec Wazuh, intégration IAM avec Keycloak et audit de sécurité applicative OWASP ASVS."
+    },
+    "skills": {
+      "title": "Compétences",
+      "description": "Compétences pratiques en sécurité et en développement, connaissances opérationnelles et feuille de route d'apprentissage, classées selon le niveau de preuve."
+    },
+    "experience": {
+      "title": "Expérience",
+      "description": "Stage de développeur logiciel chez AL Idhafa à Kasserine, sur un portail d'emploi et une plateforme de recrutement."
+    },
+    "credentials": {
+      "title": "Certifications",
+      "description": "Master Cybersécurité à la FSEG de Sfax, licence en informatique à l'ISSAT Kasserine, cours suivis et préparation ISC2 CC."
+    },
+    "about": {
+      "title": "À propos",
+      "description": "Étudiant en master cybersécurité avec une base en développement full-stack et un parcours complémentaire en design visuel."
+    },
+    "creative": {
+      "title": "Création visuelle",
+      "description": "Sélection de travaux de design graphique, de montage vidéo et de communication visuelle d'Oussama Missaoui, avec un lien vers le portfolio Behance."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contacter Oussama Missaoui pour une opportunité de PFE en cybersécurité, une collaboration ou une question technique."
+    }
+  }
+}
