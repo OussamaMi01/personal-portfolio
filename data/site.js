@@ -27,7 +27,7 @@ export const site = {
     },
     links: {
         github: 'https://github.com/OussamaMi01',
-        linkedin: 'https://www.linkedin.com/in/oussama-missaoui-a48589246/',
+        linkedin: 'https://www.linkedin.com/in/oussama-missaoui-cybersecurity/',
         behance: 'https://www.behance.net/missaououssama',
     },
 };
